@@ -1,7 +1,9 @@
 # Privacy Policy — AWS Skill Builder Coach
 
 **Publisher:** Rajesh Thota  
-**Effective date:** December 19, 2026  ## Scope
+**Effective date:** December 19, 2026
+
+## Scope
 
 This policy describes the AWS Skill Builder Coach plugin published by Rajesh Thota. The package contains a learning skill and connects to the official AWS MCP Server for AWS documentation, AWS domain skills, regional availability, and AWS account operations when the user authorizes the connection. It does not connect to AWS Skill Builder learner accounts or access course enrollments, completion history, subscriptions, or labs.
 
@@ -22,6 +24,7 @@ The publisher does not receive or retain conversation records, AWS authorization
 ## Changes and contact
 
 This policy may be updated if the plugin's implementation or data practices change. For privacy questions about the plugin, contact: **[rajesh4mhcl@gmail.com](mailto:rajesh4mhcl@gmail.com)**
+
 
 
 
