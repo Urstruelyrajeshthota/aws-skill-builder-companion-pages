@@ -1,6 +1,8 @@
 # AWS Skill Builder Coach
 
-**Publisher:** Rajesh Thota  ## Learn AWS with a practical AI coach
+**Publisher:** Rajesh Thota
+
+## Learn AWS with a practical AI coach
 
 AWS Skill Builder Coach helps developers, IT professionals, and cloud learners plan AWS study, understand cloud architecture, practise with original questions, and shape hands-on projects.
 
@@ -29,6 +31,7 @@ Rajesh Thota
 - Support: [Support](support.html)
 - Privacy: [Privacy Policy](privacy-policy.html)
 - Terms: [Terms of Use](terms-of-service.html)
+
 
 
 
